@@ -115,3 +115,30 @@ export default FunctionComponent
 <br/>
 
 ### 2-5. 디렉토리 구조 컨벤션
+
+```Bash
+src
+  ㄴ assets
+    ㄴ images
+    ㄴ fonts
+  ㄴ components
+    ㄴ Header
+      ㄴ Header.jsx
+    ㄴ Button
+      ㄴ Button.jsx
+  ㄴ pages
+    ㄴ HomePage
+      ㄴ HomePage.jsx
+```
+
+#### 2-5-1. assets
+* 말 그대로 자산을 의미한다.
+* 프로젝트에서 사용할 이미지, 비디오, 폰트 등 미디어 파일들을 모아 저장하는 곳
+#### 2-5-2. components
+* 공통 컴포넌트 관리 (Header, Footer, Nav 등)
+#### 2-5-3. assets
+* 페이지 단위의 컴포넌트 폴더로 구성
+> 💡 `components vs pages`
+> * 여러 페이지에서 동시에 사용되는 컴포넌트의 경우 components 폴더에서 관리
+> * 페이지 컴포넌트의 경우 pages 폴더에서 관리
+> * 해당 페이지 내에서만 사용하는 컴포넌트의 경우 해당 페이지 폴더 하위에서 관리하는 것이 좋음!
