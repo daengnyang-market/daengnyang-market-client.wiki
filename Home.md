@@ -75,7 +75,7 @@
 * React 컴포넌트 : **PascalCase**
   * 페이지명은 __page로 작성 (예 : HomePage.jsx, LoginPage.jsx)
   * 네이밍은 종류 - 역할 - 컴포넌트 순으로 (예 : LoginSubmitButton.jsx)
-* 이미지파일 : **kebak-case**
+* 이미지파일 : **kebab-case**
   * 네이밍은 이미지명-image로 (예 : logo-image.png, happy-lion-imgae.png)
 * jsx : **PascalCase**
 * js : **camelCase**
