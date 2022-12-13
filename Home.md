@@ -87,7 +87,7 @@
   * 함수 : '동사형'으로 작성. 무엇을 하는 함수인지 정확히 표현
     * 어떤 값으로부터 다른 값을 계산하는 함수는 `get`으로 시작 (예 : getinputValue)
 * 커스텀 훅 : `use`로 시작 (예 : uesGetWindowsSize)
-* 이벤트 함수를 보내는 prop 이름은 `on__`으로 짓고, 이빈트 함수 이름은 `handle__`로 짓기 (아래 예시 참조) 
+* 이벤트 함수 props ( `on_` ) + `네이밍` + `handler` 으로 짓기 (아래 예시 참조) 
 ```jsx
 import { MouseEvent as ReactMouseEvent, useCallback, useState } from 'react'
 
@@ -95,15 +95,15 @@ function FunctionComponent() {
   const [searchTerm, setSearchTerm] = useState('')
 
   // 이벤트 핸들러 함수
-  const handleClickSearchButton = useCallback(e) => { ... })
+  const onClickSearchButtonHandler = useCallback(e) => { ... })
 
-  const handleChangeSearchTerm = useCallback(e => { ... }) 
+  const onChangeSearchTermHandler = useCallback(e => { ... }) 
 
   // 이벤트 핸들러 prop
   return (
     <>
-      <SearchInput onChange={handleChangeSearchTerm} />
-      <SearchButton onClick={handleClickSearchButton} />
+      <SearchInput onChange={onClickSearchButtonHandler} />
+      <SearchButton onClick={onChangeSearchTermHandler} />
     </>
   )
 }
